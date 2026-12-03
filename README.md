@@ -36,7 +36,7 @@ A combat simulation project exploring gameplay systems and AI behavior.
 - AI perception, navigation, and kiting behavior.
 - Physics-based interactions and Verlet rope simulation.
 
-#### Rolling Kitchen
+#### [Rolling Kitchen](https://github.com/TimTmi/rolling-kitchen)
 *Unity · C#*
 
 A 3D cooking and food-truck simulation project.
