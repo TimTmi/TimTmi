@@ -54,5 +54,5 @@ B.S. in Information Technology
 
 ### Links
 
-- [Itch.io](https://github.com/TimTmi)
+- [Itch.io](https://tmii.itch.io)
 - [YouTube](https://www.youtube.com/@tmi-ru8cw)
